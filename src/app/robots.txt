@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://eaglewatchsecurity.co.zw/sitemap.xml

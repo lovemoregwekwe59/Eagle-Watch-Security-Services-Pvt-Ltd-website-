@@ -1,0 +1,14 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" rx="32" fill="#07111F"/>
+  <rect x="40" y="40" width="1120" height="550" rx="24" stroke="#223043" stroke-width="2"/>
+  <circle cx="925" cy="200" r="130" fill="#3E7BFA" fill-opacity="0.2"/>
+  <path d="M655 433C685 360 764 290 839 290C930 290 1000 356 1000 433V488H655V433Z" fill="#3E7BFA"/>
+  <rect x="640" y="280" width="120" height="150" rx="16" fill="#F5F7FB"/>
+  <path d="M739 280H714L684 320H742L739 280Z" fill="#07111F"/>
+  <path d="M687 320H740L781 365H643L687 320Z" fill="#A6B0BF"/>
+  <path d="M236 478C254 387 314 325 399 325C503 325 572 389 589 478H236Z" fill="#F5F7FB"/>
+  <path d="M294 228C294 183 331 146 376 146H420C465 146 502 183 502 228V270H294V228Z" fill="#3E7BFA"/>
+  <rect x="278" y="270" width="240" height="190" rx="16" fill="#0D1B2A"/>
+  <text x="120" y="255" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="56" font-weight="700">Eagle Watch Security</text>
+  <text x="120" y="325" fill="#A6B0BF" font-family="Arial, sans-serif" font-size="28">Protecting People. Securing Tomorrow.</text>
+</svg>
